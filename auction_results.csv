@@ -1,0 +1,1001 @@
+user_id,age,interest,city,device,winner,winning_bid,click_probability,clicked,converted
+1,51,coffee,Atlanta,mobile,Starbucks,2.52,0.25,1,0
+2,41,coffee,Miami,desktop,Starbucks,3.0,0.28,0,0
+3,30,sports,Miami,mobile,Nike,4.63,0.33,0,0
+4,21,sports,Orlando,desktop,Adidas,4.91,0.33,0,0
+5,30,technology,Miami,mobile,Apple,9.01,0.33,0,0
+6,64,technology,New York,desktop,Samsung,5.4,0.25,0,0
+7,36,coffee,Tampa,mobile,Starbucks,3.28,0.33,1,0
+8,38,coffee,Atlanta,desktop,Starbucks,2.73,0.28,0,0
+9,46,cars,Miami,mobile,Tesla,6.86,0.28,1,0
+10,65,cars,New York,desktop,Tesla,5.76,0.25,0,0
+11,48,cars,Orlando,desktop,Tesla,7.49,0.33,0,0
+12,62,cars,Tampa,mobile,Tesla,4.8,0.2,1,0
+13,38,technology,Orlando,desktop,Samsung,7.02,0.33,1,0
+14,49,coffee,Orlando,desktop,Starbucks,2.1,0.2,0,0
+15,54,technology,Miami,mobile,Apple,6.93,0.25,0,0
+16,58,technology,Tampa,mobile,Apple,6.3,0.25,0,0
+17,47,cars,Miami,mobile,Tesla,6.86,0.28,0,0
+18,19,coffee,Atlanta,mobile,Starbucks,3.28,0.33,1,1
+19,22,technology,New York,mobile,Apple,8.19,0.33,0,0
+20,39,coffee,New York,desktop,Starbucks,2.73,0.28,1,1
+21,24,cars,Orlando,desktop,Tesla,5.76,0.25,0,0
+22,62,coffee,Orlando,desktop,Starbucks,2.1,0.2,0,0
+23,34,sports,Orlando,desktop,Adidas,4.91,0.33,0,0
+24,40,sports,Tampa,mobile,Adidas,4.1,0.28,0,0
+25,29,technology,Orlando,desktop,Samsung,7.02,0.33,0,0
+26,59,cars,New York,mobile,Tesla,4.8,0.2,1,0
+27,48,sports,Tampa,desktop,Adidas,3.78,0.25,1,0
+28,54,coffee,Atlanta,desktop,Starbucks,2.1,0.2,0,0
+29,37,coffee,Tampa,desktop,Starbucks,2.73,0.28,1,0
+30,27,technology,Orlando,mobile,Apple,8.19,0.33,1,0
+31,53,cars,Atlanta,mobile,Toyota,5.85,0.33,1,0
+32,54,cars,New York,desktop,Tesla,5.76,0.25,1,0
+33,60,coffee,Orlando,desktop,Starbucks,2.1,0.2,0,0
+34,22,sports,New York,mobile,Nike,4.21,0.33,0,0
+35,20,technology,Atlanta,mobile,Apple,8.19,0.33,0,0
+36,34,cars,New York,desktop,Tesla,7.49,0.33,0,0
+37,27,coffee,Miami,mobile,Starbucks,3.6,0.33,0,0
+38,32,technology,Atlanta,mobile,Apple,8.19,0.33,0,0
+39,41,sports,Orlando,mobile,Nike,3.24,0.25,1,0
+40,33,technology,Orlando,desktop,Samsung,7.02,0.33,0,0
+41,22,technology,Atlanta,desktop,Samsung,7.02,0.33,0,0
+42,51,sports,Atlanta,desktop,Adidas,3.78,0.25,0,0
+43,52,technology,Miami,mobile,Apple,6.93,0.25,1,0
+44,57,technology,Orlando,mobile,Apple,6.3,0.25,0,0
+45,28,coffee,Miami,desktop,Starbucks,3.0,0.28,0,0
+46,31,sports,Tampa,desktop,Adidas,4.91,0.33,1,1
+47,57,sports,Orlando,desktop,Adidas,3.78,0.25,0,0
+48,60,technology,Miami,mobile,Apple,6.93,0.25,0,0
+49,57,cars,Orlando,desktop,Tesla,5.76,0.25,0,0
+50,44,cars,Orlando,desktop,Tesla,7.49,0.33,0,0
+51,37,sports,Atlanta,desktop,Adidas,4.91,0.33,1,0
+52,56,technology,New York,desktop,Samsung,5.4,0.25,0,0
+53,38,sports,Atlanta,desktop,Adidas,4.91,0.33,0,0
+54,42,technology,New York,mobile,Apple,8.19,0.33,0,0
+55,45,coffee,Atlanta,mobile,Starbucks,3.28,0.33,0,0
+56,30,coffee,Miami,desktop,Starbucks,3.0,0.28,0,0
+57,65,cars,Tampa,desktop,Tesla,5.76,0.25,0,0
+58,50,coffee,Tampa,mobile,Starbucks,2.52,0.25,0,0
+59,62,technology,Atlanta,mobile,Apple,6.3,0.25,0,0
+60,26,technology,Orlando,desktop,Samsung,7.02,0.33,0,0
+61,48,technology,New York,mobile,Apple,6.3,0.25,0,0
+62,48,coffee,Orlando,desktop,Starbucks,2.1,0.2,0,0
+63,49,cars,Orlando,mobile,Tesla,6.24,0.28,0,0
+64,51,coffee,Miami,mobile,Starbucks,2.77,0.25,1,1
+65,54,technology,Atlanta,desktop,Samsung,5.4,0.25,1,1
+66,58,cars,Atlanta,desktop,Tesla,5.76,0.25,1,0
+67,28,sports,Miami,mobile,Nike,4.63,0.33,0,0
+68,64,technology,New York,mobile,Apple,6.3,0.25,0,0
+69,30,cars,Tampa,mobile,Tesla,6.24,0.28,0,0
+70,57,technology,New York,mobile,Apple,6.3,0.25,0,0
+71,53,cars,Orlando,desktop,Tesla,5.76,0.25,0,0
+72,58,coffee,Miami,desktop,Starbucks,2.31,0.2,0,0
+73,58,coffee,New York,mobile,Starbucks,2.52,0.25,0,0
+74,60,coffee,Orlando,mobile,Starbucks,2.52,0.25,0,0
+75,51,cars,Tampa,mobile,Toyota,5.85,0.33,0,0
+76,42,sports,Atlanta,desktop,Adidas,3.78,0.25,1,0
+77,33,coffee,Orlando,desktop,Starbucks,2.73,0.28,0,0
+78,26,sports,Atlanta,desktop,Adidas,4.91,0.33,0,0
+79,26,technology,Atlanta,mobile,Apple,8.19,0.33,0,0
+80,65,sports,New York,mobile,Nike,3.24,0.25,0,0
+81,28,cars,Tampa,desktop,Tesla,7.49,0.33,0,0
+82,54,cars,Tampa,mobile,Toyota,5.85,0.33,1,0
+83,53,sports,New York,desktop,Adidas,3.78,0.25,0,0
+84,31,technology,Atlanta,desktop,Samsung,7.02,0.33,0,0
+85,59,sports,Tampa,mobile,Nike,3.24,0.25,1,0
+86,29,technology,Atlanta,desktop,Samsung,7.02,0.33,1,0
+87,36,technology,Miami,mobile,Apple,9.01,0.33,1,1
+88,58,coffee,Orlando,mobile,Starbucks,2.52,0.25,0,0
+89,31,coffee,Tampa,desktop,Starbucks,2.73,0.28,0,0
+90,44,technology,Miami,desktop,Samsung,7.72,0.33,0,0
+91,28,coffee,Orlando,mobile,Starbucks,3.28,0.33,1,0
+92,51,sports,New York,mobile,Nike,3.24,0.25,0,0
+93,43,cars,Orlando,desktop,Tesla,7.49,0.33,0,0
+94,18,sports,Miami,desktop,Adidas,5.41,0.33,1,1
+95,30,technology,Miami,desktop,Samsung,7.72,0.33,1,0
+96,22,sports,Miami,desktop,Adidas,5.41,0.33,1,0
+97,40,sports,Atlanta,desktop,Adidas,4.91,0.33,0,0
+98,29,coffee,Tampa,mobile,Starbucks,3.28,0.33,1,1
+99,62,sports,New York,desktop,Adidas,3.78,0.25,0,0
+100,63,technology,Orlando,desktop,Samsung,5.4,0.25,1,0
+101,48,coffee,Orlando,mobile,Starbucks,2.52,0.25,0,0
+102,41,technology,Miami,desktop,Samsung,7.72,0.33,1,1
+103,54,coffee,Atlanta,mobile,Starbucks,2.52,0.25,1,0
+104,22,technology,Atlanta,mobile,Apple,8.19,0.33,0,0
+105,48,sports,Orlando,mobile,Nike,3.24,0.25,0,0
+106,41,sports,New York,mobile,Nike,3.24,0.25,1,0
+107,28,technology,Miami,desktop,Samsung,7.72,0.33,0,0
+108,48,coffee,Atlanta,mobile,Starbucks,2.52,0.25,1,0
+109,64,technology,Orlando,desktop,Samsung,5.4,0.25,0,0
+110,31,sports,Atlanta,mobile,Nike,4.21,0.33,0,0
+111,47,coffee,New York,mobile,Starbucks,2.52,0.25,0,0
+112,46,cars,Tampa,mobile,Tesla,6.24,0.28,0,0
+113,46,cars,Atlanta,mobile,Tesla,6.24,0.28,0,0
+114,33,sports,Atlanta,desktop,Adidas,4.91,0.33,0,0
+115,48,technology,Atlanta,mobile,Apple,6.3,0.25,0,0
+116,43,sports,Miami,mobile,Nike,3.56,0.25,0,0
+117,58,cars,Miami,desktop,Tesla,6.34,0.25,1,0
+118,40,sports,Orlando,desktop,Adidas,4.91,0.33,0,0
+119,34,coffee,Tampa,mobile,Starbucks,3.28,0.33,0,0
+120,23,technology,Orlando,desktop,Samsung,7.02,0.33,0,0
+121,49,technology,Tampa,mobile,Apple,6.3,0.25,1,1
+122,31,technology,Atlanta,desktop,Samsung,7.02,0.33,1,0
+123,30,coffee,Atlanta,desktop,Starbucks,2.73,0.28,0,0
+124,37,coffee,Orlando,desktop,Starbucks,2.73,0.28,0,0
+125,42,sports,New York,desktop,Adidas,3.78,0.25,0,0
+126,20,coffee,Miami,desktop,Starbucks,3.0,0.28,0,0
+127,64,cars,Orlando,desktop,Tesla,5.76,0.25,0,0
+128,29,technology,New York,mobile,Apple,8.19,0.33,1,1
+129,58,cars,Tampa,mobile,Tesla,4.8,0.2,1,0
+130,30,sports,Atlanta,desktop,Adidas,4.91,0.33,0,0
+131,49,sports,New York,mobile,Nike,3.24,0.25,1,0
+132,43,coffee,Miami,mobile,Starbucks,3.6,0.33,0,0
+133,62,coffee,Orlando,desktop,Starbucks,2.1,0.2,0,0
+134,52,technology,Tampa,desktop,Samsung,5.4,0.25,1,0
+135,53,technology,Tampa,mobile,Apple,6.3,0.25,0,0
+136,49,cars,Orlando,mobile,Tesla,6.24,0.28,0,0
+137,28,sports,New York,mobile,Nike,4.21,0.33,0,0
+138,58,technology,New York,mobile,Apple,6.3,0.25,0,0
+139,31,cars,Orlando,desktop,Tesla,7.49,0.33,0,0
+140,49,technology,Tampa,desktop,Samsung,7.02,0.33,1,0
+141,21,sports,Orlando,mobile,Nike,4.21,0.33,0,0
+142,35,technology,Orlando,mobile,Apple,8.19,0.33,0,0
+143,51,technology,Tampa,mobile,Apple,6.3,0.25,0,0
+144,60,cars,New York,mobile,Tesla,4.8,0.2,1,0
+145,41,cars,Tampa,desktop,Tesla,7.49,0.33,1,0
+146,59,cars,Tampa,desktop,Tesla,5.76,0.25,0,0
+147,35,sports,Tampa,desktop,Adidas,4.91,0.33,0,0
+148,59,sports,New York,mobile,Nike,3.24,0.25,1,0
+149,50,coffee,Miami,desktop,Starbucks,2.31,0.2,0,0
+150,55,coffee,Orlando,mobile,Starbucks,2.52,0.25,0,0
+151,43,technology,Tampa,mobile,Apple,8.19,0.33,1,0
+152,65,coffee,Miami,desktop,Starbucks,2.31,0.2,0,0
+153,34,cars,Atlanta,desktop,Tesla,7.49,0.33,1,0
+154,21,coffee,Atlanta,desktop,Starbucks,2.73,0.28,0,0
+155,61,sports,New York,mobile,Nike,3.24,0.25,1,0
+156,51,cars,New York,desktop,Tesla,5.76,0.25,0,0
+157,23,cars,Miami,desktop,Tesla,6.34,0.25,1,1
+158,29,cars,Orlando,mobile,Tesla,6.24,0.28,0,0
+159,41,sports,New York,desktop,Adidas,3.78,0.25,1,1
+160,21,coffee,Tampa,mobile,Starbucks,3.28,0.33,0,0
+161,63,sports,Miami,mobile,Nike,3.56,0.25,1,1
+162,29,technology,New York,desktop,Samsung,7.02,0.33,1,0
+163,59,technology,New York,mobile,Apple,6.3,0.25,0,0
+164,29,technology,Tampa,mobile,Apple,8.19,0.33,0,0
+165,19,cars,Orlando,mobile,Tesla,4.8,0.2,1,1
+166,46,cars,New York,mobile,Tesla,6.24,0.28,0,0
+167,63,sports,New York,mobile,Nike,3.24,0.25,1,0
+168,42,cars,Tampa,desktop,Tesla,7.49,0.33,0,0
+169,52,technology,Atlanta,mobile,Apple,6.3,0.25,1,1
+170,27,cars,New York,desktop,Tesla,7.49,0.33,0,0
+171,34,sports,New York,mobile,Nike,4.21,0.33,0,0
+172,63,coffee,New York,mobile,Starbucks,2.52,0.25,1,0
+173,32,coffee,New York,mobile,Starbucks,3.28,0.33,0,0
+174,19,cars,Atlanta,desktop,Tesla,5.76,0.25,0,0
+175,28,technology,Orlando,mobile,Apple,8.19,0.33,0,0
+176,55,coffee,Tampa,desktop,Starbucks,2.1,0.2,0,0
+177,40,coffee,New York,desktop,Starbucks,2.73,0.28,1,1
+178,58,coffee,Atlanta,desktop,Starbucks,2.1,0.2,0,0
+179,48,technology,Orlando,desktop,Samsung,7.02,0.33,0,0
+180,59,cars,Atlanta,mobile,Tesla,4.8,0.2,0,0
+181,30,cars,Miami,desktop,Tesla,8.24,0.33,0,0
+182,19,technology,New York,mobile,Apple,6.3,0.25,0,0
+183,39,coffee,New York,desktop,Starbucks,2.73,0.28,0,0
+184,30,sports,Tampa,mobile,Nike,4.21,0.33,1,0
+185,63,technology,New York,mobile,Apple,6.3,0.25,0,0
+186,40,coffee,Miami,mobile,Starbucks,3.6,0.33,0,0
+187,58,technology,Tampa,mobile,Apple,6.3,0.25,0,0
+188,29,coffee,Tampa,mobile,Starbucks,3.28,0.33,0,0
+189,63,coffee,Orlando,desktop,Starbucks,2.1,0.2,0,0
+190,52,cars,Miami,mobile,Toyota,6.44,0.33,0,0
+191,60,technology,Orlando,desktop,Samsung,5.4,0.25,0,0
+192,50,technology,Tampa,mobile,Apple,6.3,0.25,1,0
+193,42,coffee,Miami,mobile,Starbucks,3.6,0.33,0,0
+194,41,coffee,Tampa,desktop,Starbucks,2.73,0.28,0,0
+195,47,coffee,New York,desktop,Starbucks,2.1,0.2,0,0
+196,31,cars,Miami,mobile,Tesla,6.86,0.28,1,1
+197,19,coffee,Orlando,desktop,Starbucks,2.73,0.28,0,0
+198,41,coffee,Atlanta,mobile,Starbucks,3.28,0.33,1,0
+199,56,sports,New York,desktop,Adidas,3.78,0.25,0,0
+200,50,cars,Tampa,mobile,Tesla,6.24,0.28,0,0
+201,18,cars,Tampa,mobile,Tesla,4.8,0.2,0,0
+202,53,sports,Miami,mobile,Nike,3.56,0.25,0,0
+203,33,sports,Orlando,mobile,Nike,4.21,0.33,1,0
+204,19,cars,New York,desktop,Tesla,5.76,0.25,0,0
+205,36,technology,New York,mobile,Apple,8.19,0.33,0,0
+206,27,technology,Miami,mobile,Apple,9.01,0.33,1,1
+207,38,coffee,Miami,mobile,Starbucks,3.6,0.33,0,0
+208,31,sports,New York,desktop,Adidas,4.91,0.33,0,0
+209,36,technology,Tampa,desktop,Samsung,7.02,0.33,0,0
+210,56,coffee,Tampa,desktop,Starbucks,2.1,0.2,0,0
+211,20,sports,Atlanta,desktop,Adidas,4.91,0.33,1,0
+212,64,coffee,Tampa,desktop,Starbucks,2.1,0.2,0,0
+213,43,coffee,New York,desktop,Starbucks,2.73,0.28,0,0
+214,56,coffee,Atlanta,desktop,Starbucks,2.1,0.2,0,0
+215,60,cars,Atlanta,desktop,Tesla,5.76,0.25,0,0
+216,51,cars,Orlando,mobile,Toyota,5.85,0.33,1,0
+217,33,sports,Tampa,mobile,Nike,4.21,0.33,0,0
+218,53,sports,Tampa,desktop,Adidas,3.78,0.25,0,0
+219,54,sports,Miami,mobile,Nike,3.56,0.25,0,0
+220,51,technology,New York,desktop,Samsung,5.4,0.25,0,0
+221,33,sports,Atlanta,mobile,Nike,4.21,0.33,0,0
+222,27,coffee,Orlando,mobile,Starbucks,3.28,0.33,0,0
+223,41,coffee,Tampa,mobile,Starbucks,3.28,0.33,1,0
+224,25,cars,New York,desktop,Tesla,7.49,0.33,0,0
+225,41,technology,New York,mobile,Apple,8.19,0.33,0,0
+226,27,cars,New York,desktop,Tesla,7.49,0.33,1,0
+227,28,sports,Miami,desktop,Adidas,5.41,0.33,0,0
+228,21,sports,Miami,mobile,Nike,4.63,0.33,1,1
+229,55,coffee,Orlando,desktop,Starbucks,2.1,0.2,0,0
+230,40,sports,Tampa,mobile,Adidas,4.1,0.28,0,0
+231,20,coffee,Atlanta,desktop,Starbucks,2.73,0.28,0,0
+232,55,coffee,Tampa,mobile,Starbucks,2.52,0.25,1,0
+233,45,technology,Miami,desktop,Samsung,7.72,0.33,0,0
+234,27,coffee,Tampa,mobile,Starbucks,3.28,0.33,1,0
+235,22,sports,Miami,desktop,Adidas,5.41,0.33,0,0
+236,37,technology,New York,mobile,Apple,8.19,0.33,0,0
+237,21,technology,Miami,mobile,Apple,9.01,0.33,1,0
+238,18,sports,Tampa,mobile,Nike,4.21,0.33,1,1
+239,19,sports,New York,desktop,Adidas,4.91,0.33,0,0
+240,56,sports,Orlando,desktop,Adidas,3.78,0.25,0,0
+241,46,sports,New York,desktop,Adidas,3.78,0.25,0,0
+242,25,coffee,Tampa,desktop,Starbucks,2.73,0.28,1,0
+243,20,technology,New York,desktop,Samsung,7.02,0.33,0,0
+244,55,technology,Atlanta,desktop,Samsung,5.4,0.25,0,0
+245,23,coffee,Atlanta,mobile,Starbucks,3.28,0.33,0,0
+246,50,cars,New York,mobile,Tesla,6.24,0.28,0,0
+247,27,coffee,Miami,desktop,Starbucks,3.0,0.28,0,0
+248,59,sports,Tampa,mobile,Nike,3.24,0.25,0,0
+249,61,coffee,Miami,desktop,Starbucks,2.31,0.2,0,0
+250,42,cars,New York,desktop,Tesla,7.49,0.33,0,0
+251,35,coffee,New York,mobile,Starbucks,3.28,0.33,0,0
+252,28,coffee,Atlanta,desktop,Starbucks,2.73,0.28,0,0
+253,42,cars,Tampa,desktop,Tesla,7.49,0.33,1,0
+254,39,coffee,Orlando,mobile,Starbucks,3.28,0.33,0,0
+255,54,coffee,Orlando,desktop,Starbucks,2.1,0.2,1,0
+256,41,coffee,New York,mobile,Starbucks,3.28,0.33,0,0
+257,48,sports,Tampa,desktop,Adidas,3.78,0.25,0,0
+258,57,technology,New York,desktop,Samsung,5.4,0.25,0,0
+259,39,sports,Atlanta,desktop,Adidas,4.91,0.33,1,0
+260,18,coffee,Miami,desktop,Starbucks,3.0,0.28,1,0
+261,29,cars,Tampa,mobile,Tesla,6.24,0.28,1,0
+262,58,coffee,Miami,desktop,Starbucks,2.31,0.2,0,0
+263,38,cars,Tampa,mobile,Tesla,6.24,0.28,0,0
+264,46,technology,New York,desktop,Samsung,7.02,0.33,0,0
+265,28,coffee,Atlanta,mobile,Starbucks,3.28,0.33,0,0
+266,59,coffee,New York,desktop,Starbucks,2.1,0.2,1,1
+267,41,sports,Miami,mobile,Nike,3.56,0.25,1,1
+268,60,sports,Orlando,desktop,Adidas,3.78,0.25,0,0
+269,47,cars,Tampa,mobile,Tesla,6.24,0.28,0,0
+270,36,technology,New York,desktop,Samsung,7.02,0.33,0,0
+271,54,cars,Tampa,mobile,Toyota,5.85,0.33,1,0
+272,49,coffee,Tampa,desktop,Starbucks,2.1,0.2,0,0
+273,27,sports,Orlando,mobile,Nike,4.21,0.33,0,0
+274,56,coffee,Miami,mobile,Starbucks,2.77,0.25,0,0
+275,60,coffee,Miami,mobile,Starbucks,2.77,0.25,1,0
+276,61,coffee,Tampa,mobile,Starbucks,2.52,0.25,0,0
+277,37,cars,Atlanta,mobile,Tesla,6.24,0.28,0,0
+278,20,sports,Orlando,mobile,Nike,4.21,0.33,1,0
+279,36,coffee,Atlanta,mobile,Starbucks,3.28,0.33,1,0
+280,54,sports,Miami,mobile,Nike,3.56,0.25,0,0
+281,31,coffee,Miami,desktop,Starbucks,3.0,0.28,0,0
+282,37,sports,Miami,mobile,Adidas,4.5,0.28,0,0
+283,23,cars,Miami,desktop,Tesla,6.34,0.25,0,0
+284,21,cars,New York,mobile,Tesla,4.8,0.2,1,0
+285,42,cars,Atlanta,desktop,Tesla,7.49,0.33,0,0
+286,32,technology,Tampa,desktop,Samsung,7.02,0.33,0,0
+287,49,coffee,Orlando,mobile,Starbucks,2.52,0.25,0,0
+288,42,sports,Tampa,desktop,Adidas,3.78,0.25,0,0
+289,64,sports,New York,desktop,Adidas,3.78,0.25,0,0
+290,43,technology,Atlanta,desktop,Samsung,7.02,0.33,0,0
+291,46,technology,Orlando,desktop,Samsung,7.02,0.33,0,0
+292,39,cars,Tampa,desktop,Tesla,7.49,0.33,1,0
+293,30,coffee,Tampa,desktop,Starbucks,2.73,0.28,0,0
+294,28,coffee,Orlando,mobile,Starbucks,3.28,0.33,0,0
+295,21,technology,Atlanta,desktop,Samsung,7.02,0.33,1,0
+296,48,cars,Miami,mobile,Tesla,6.86,0.28,0,0
+297,26,technology,Tampa,desktop,Samsung,7.02,0.33,0,0
+298,27,coffee,Tampa,desktop,Starbucks,2.73,0.28,0,0
+299,63,technology,Miami,mobile,Apple,6.93,0.25,0,0
+300,32,coffee,Orlando,desktop,Starbucks,2.73,0.28,0,0
+301,24,sports,Tampa,mobile,Nike,4.21,0.33,0,0
+302,56,coffee,Orlando,mobile,Starbucks,2.52,0.25,0,0
+303,64,technology,Tampa,mobile,Apple,6.3,0.25,0,0
+304,18,technology,Miami,desktop,Samsung,5.94,0.25,0,0
+305,36,cars,New York,mobile,Tesla,6.24,0.28,1,1
+306,53,technology,Orlando,mobile,Apple,6.3,0.25,0,0
+307,19,cars,Orlando,desktop,Tesla,5.76,0.25,1,0
+308,39,coffee,Orlando,desktop,Starbucks,2.73,0.28,0,0
+309,40,cars,New York,mobile,Tesla,6.24,0.28,0,0
+310,54,sports,Atlanta,mobile,Nike,3.24,0.25,0,0
+311,18,coffee,New York,mobile,Starbucks,3.28,0.33,0,0
+312,30,technology,Atlanta,desktop,Samsung,7.02,0.33,0,0
+313,65,technology,Miami,mobile,Apple,6.93,0.25,1,0
+314,31,technology,Tampa,desktop,Samsung,7.02,0.33,0,0
+315,62,technology,Miami,mobile,Apple,6.93,0.25,1,0
+316,20,sports,Orlando,mobile,Nike,4.21,0.33,1,0
+317,32,sports,Atlanta,mobile,Nike,4.21,0.33,0,0
+318,58,sports,New York,mobile,Nike,3.24,0.25,0,0
+319,62,technology,Miami,desktop,Samsung,5.94,0.25,0,0
+320,37,coffee,Tampa,mobile,Starbucks,3.28,0.33,1,1
+321,39,cars,Tampa,mobile,Tesla,6.24,0.28,0,0
+322,35,technology,Miami,mobile,Apple,9.01,0.33,1,0
+323,41,technology,New York,desktop,Samsung,7.02,0.33,1,0
+324,49,technology,Atlanta,mobile,Apple,6.3,0.25,0,0
+325,56,cars,Miami,mobile,Tesla,5.28,0.2,0,0
+326,57,coffee,Tampa,desktop,Starbucks,2.1,0.2,0,0
+327,24,coffee,Miami,mobile,Starbucks,3.6,0.33,0,0
+328,63,technology,Miami,desktop,Samsung,5.94,0.25,1,1
+329,19,cars,Atlanta,desktop,Tesla,5.76,0.25,1,0
+330,38,coffee,Atlanta,desktop,Starbucks,2.73,0.28,0,0
+331,39,technology,Tampa,mobile,Apple,8.19,0.33,1,0
+332,31,technology,Atlanta,desktop,Samsung,7.02,0.33,0,0
+333,28,sports,Miami,desktop,Adidas,5.41,0.33,1,0
+334,28,coffee,New York,mobile,Starbucks,3.28,0.33,1,0
+335,46,coffee,Atlanta,mobile,Starbucks,2.52,0.25,0,0
+336,46,sports,Orlando,mobile,Nike,3.24,0.25,0,0
+337,37,cars,Orlando,desktop,Tesla,7.49,0.33,0,0
+338,58,technology,Tampa,desktop,Samsung,5.4,0.25,0,0
+339,35,technology,New York,mobile,Apple,8.19,0.33,0,0
+340,33,technology,Orlando,desktop,Samsung,7.02,0.33,1,0
+341,32,sports,Atlanta,desktop,Adidas,4.91,0.33,1,0
+342,56,cars,Miami,desktop,Tesla,6.34,0.25,0,0
+343,29,cars,Atlanta,mobile,Tesla,6.24,0.28,0,0
+344,27,technology,Miami,desktop,Samsung,7.72,0.33,1,0
+345,41,technology,Orlando,desktop,Samsung,7.02,0.33,0,0
+346,27,sports,Atlanta,mobile,Nike,4.21,0.33,0,0
+347,38,technology,Miami,mobile,Apple,9.01,0.33,0,0
+348,28,technology,Atlanta,mobile,Apple,8.19,0.33,0,0
+349,53,cars,Tampa,desktop,Tesla,5.76,0.25,0,0
+350,33,technology,New York,mobile,Apple,8.19,0.33,1,0
+351,37,coffee,New York,desktop,Starbucks,2.73,0.28,0,0
+352,35,technology,Atlanta,mobile,Apple,8.19,0.33,0,0
+353,50,coffee,Orlando,desktop,Starbucks,2.1,0.2,1,0
+354,48,cars,Atlanta,desktop,Tesla,7.49,0.33,1,0
+355,61,cars,New York,desktop,Tesla,5.76,0.25,0,0
+356,42,technology,Miami,mobile,Apple,9.01,0.33,0,0
+357,39,technology,Tampa,mobile,Apple,8.19,0.33,0,0
+358,43,technology,New York,mobile,Apple,8.19,0.33,0,0
+359,23,coffee,Orlando,mobile,Starbucks,3.28,0.33,0,0
+360,26,cars,Atlanta,desktop,Tesla,7.49,0.33,1,1
+361,46,sports,Atlanta,desktop,Adidas,3.78,0.25,0,0
+362,30,cars,New York,mobile,Tesla,6.24,0.28,0,0
+363,23,coffee,New York,desktop,Starbucks,2.73,0.28,0,0
+364,47,sports,Tampa,mobile,Nike,3.24,0.25,0,0
+365,62,technology,Miami,mobile,Apple,6.93,0.25,0,0
+366,47,sports,New York,desktop,Adidas,3.78,0.25,0,0
+367,23,coffee,New York,desktop,Starbucks,2.73,0.28,0,0
+368,64,technology,Atlanta,desktop,Samsung,5.4,0.25,0,0
+369,54,technology,Tampa,mobile,Apple,6.3,0.25,0,0
+370,54,coffee,Miami,mobile,Starbucks,2.77,0.25,1,0
+371,22,technology,New York,mobile,Apple,8.19,0.33,0,0
+372,43,technology,Atlanta,mobile,Apple,8.19,0.33,0,0
+373,54,coffee,Miami,desktop,Starbucks,2.31,0.2,0,0
+374,31,sports,Tampa,desktop,Adidas,4.91,0.33,0,0
+375,45,cars,Tampa,desktop,Tesla,7.49,0.33,0,0
+376,55,sports,Atlanta,mobile,Nike,3.24,0.25,0,0
+377,56,coffee,Miami,mobile,Starbucks,2.77,0.25,1,0
+378,39,cars,Atlanta,desktop,Tesla,7.49,0.33,0,0
+379,39,sports,New York,mobile,Adidas,4.1,0.28,1,0
+380,20,sports,Tampa,mobile,Nike,4.21,0.33,1,0
+381,55,technology,Tampa,desktop,Samsung,5.4,0.25,0,0
+382,32,cars,Orlando,desktop,Tesla,7.49,0.33,1,1
+383,60,cars,Miami,mobile,Tesla,5.28,0.2,0,0
+384,42,coffee,New York,mobile,Starbucks,3.28,0.33,1,0
+385,47,cars,Tampa,mobile,Tesla,6.24,0.28,0,0
+386,35,cars,Orlando,mobile,Tesla,6.24,0.28,0,0
+387,29,technology,Atlanta,desktop,Samsung,7.02,0.33,0,0
+388,44,sports,New York,mobile,Nike,3.24,0.25,0,0
+389,42,sports,Orlando,mobile,Nike,3.24,0.25,0,0
+390,55,coffee,Miami,desktop,Starbucks,2.31,0.2,0,0
+391,62,cars,Orlando,mobile,Tesla,4.8,0.2,0,0
+392,25,sports,New York,desktop,Adidas,4.91,0.33,1,0
+393,65,technology,Miami,mobile,Apple,6.93,0.25,0,0
+394,36,sports,Tampa,desktop,Adidas,4.91,0.33,0,0
+395,45,technology,Miami,mobile,Apple,9.01,0.33,0,0
+396,64,cars,Miami,mobile,Tesla,5.28,0.2,0,0
+397,44,technology,Miami,mobile,Apple,9.01,0.33,0,0
+398,23,sports,Orlando,desktop,Adidas,4.91,0.33,0,0
+399,29,technology,Atlanta,mobile,Apple,8.19,0.33,0,0
+400,21,sports,New York,mobile,Nike,4.21,0.33,1,0
+401,19,sports,Tampa,mobile,Nike,4.21,0.33,0,0
+402,33,sports,Miami,mobile,Nike,4.63,0.33,0,0
+403,30,coffee,Atlanta,desktop,Starbucks,2.73,0.28,1,0
+404,49,coffee,Orlando,desktop,Starbucks,2.1,0.2,0,0
+405,18,coffee,Atlanta,mobile,Starbucks,3.28,0.33,0,0
+406,19,cars,Orlando,mobile,Tesla,4.8,0.2,0,0
+407,49,coffee,Orlando,mobile,Starbucks,2.52,0.25,0,0
+408,46,cars,Atlanta,mobile,Tesla,6.24,0.28,0,0
+409,28,technology,Orlando,mobile,Apple,8.19,0.33,0,0
+410,63,sports,Tampa,mobile,Nike,3.24,0.25,0,0
+411,34,technology,Tampa,mobile,Apple,8.19,0.33,1,0
+412,27,coffee,Tampa,desktop,Starbucks,2.73,0.28,0,0
+413,25,technology,Atlanta,desktop,Samsung,7.02,0.33,0,0
+414,44,sports,Orlando,desktop,Adidas,3.78,0.25,0,0
+415,50,sports,Miami,mobile,Nike,3.56,0.25,0,0
+416,40,cars,Tampa,mobile,Tesla,6.24,0.28,0,0
+417,34,technology,New York,desktop,Samsung,7.02,0.33,0,0
+418,49,technology,Orlando,mobile,Apple,6.3,0.25,1,0
+419,60,technology,Atlanta,desktop,Samsung,5.4,0.25,0,0
+420,27,coffee,Atlanta,desktop,Starbucks,2.73,0.28,0,0
+421,58,sports,New York,desktop,Adidas,3.78,0.25,0,0
+422,28,coffee,Orlando,desktop,Starbucks,2.73,0.28,0,0
+423,35,sports,New York,desktop,Adidas,4.91,0.33,0,0
+424,50,cars,Atlanta,mobile,Tesla,6.24,0.28,0,0
+425,56,sports,Orlando,mobile,Nike,3.24,0.25,1,0
+426,61,coffee,Orlando,desktop,Starbucks,2.1,0.2,0,0
+427,47,cars,Miami,mobile,Tesla,6.86,0.28,0,0
+428,41,technology,Miami,desktop,Samsung,7.72,0.33,0,0
+429,58,sports,Miami,desktop,Adidas,4.16,0.25,0,0
+430,44,sports,Atlanta,desktop,Adidas,3.78,0.25,0,0
+431,36,cars,Orlando,mobile,Tesla,6.24,0.28,0,0
+432,44,cars,Orlando,mobile,Tesla,6.24,0.28,1,0
+433,60,sports,Miami,mobile,Nike,3.56,0.25,0,0
+434,53,cars,Atlanta,mobile,Toyota,5.85,0.33,1,0
+435,61,coffee,Orlando,desktop,Starbucks,2.1,0.2,0,0
+436,22,coffee,Tampa,mobile,Starbucks,3.28,0.33,1,0
+437,27,sports,Tampa,mobile,Nike,4.21,0.33,1,0
+438,31,cars,Tampa,mobile,Tesla,6.24,0.28,0,0
+439,39,sports,New York,desktop,Adidas,4.91,0.33,0,0
+440,26,coffee,Atlanta,mobile,Starbucks,3.28,0.33,1,0
+441,45,coffee,Miami,desktop,Starbucks,3.0,0.28,0,0
+442,20,technology,New York,desktop,Samsung,7.02,0.33,0,0
+443,55,sports,Tampa,desktop,Adidas,3.78,0.25,0,0
+444,49,coffee,New York,desktop,Starbucks,2.1,0.2,0,0
+445,43,technology,Miami,mobile,Apple,9.01,0.33,0,0
+446,34,sports,New York,desktop,Adidas,4.91,0.33,0,0
+447,52,technology,Tampa,desktop,Samsung,5.4,0.25,0,0
+448,64,sports,New York,desktop,Adidas,3.78,0.25,0,0
+449,34,coffee,Tampa,desktop,Starbucks,2.73,0.28,1,0
+450,30,coffee,New York,mobile,Starbucks,3.28,0.33,1,1
+451,37,technology,Miami,mobile,Apple,9.01,0.33,1,1
+452,36,sports,New York,mobile,Adidas,4.1,0.28,0,0
+453,40,coffee,Orlando,mobile,Starbucks,3.28,0.33,1,0
+454,60,cars,Atlanta,desktop,Tesla,5.76,0.25,0,0
+455,53,technology,Orlando,mobile,Apple,6.3,0.25,0,0
+456,60,cars,Atlanta,mobile,Tesla,4.8,0.2,0,0
+457,48,technology,Atlanta,desktop,Samsung,7.02,0.33,0,0
+458,18,cars,Tampa,desktop,Tesla,5.76,0.25,0,0
+459,32,cars,Miami,mobile,Tesla,6.86,0.28,0,0
+460,63,technology,New York,mobile,Apple,6.3,0.25,0,0
+461,58,sports,New York,mobile,Nike,3.24,0.25,0,0
+462,30,sports,New York,desktop,Adidas,4.91,0.33,0,0
+463,56,cars,Miami,mobile,Tesla,5.28,0.2,0,0
+464,43,technology,Atlanta,desktop,Samsung,7.02,0.33,1,0
+465,31,sports,Tampa,mobile,Nike,4.21,0.33,1,0
+466,40,technology,Tampa,desktop,Samsung,7.02,0.33,0,0
+467,53,coffee,Miami,mobile,Starbucks,2.77,0.25,1,0
+468,55,cars,New York,desktop,Tesla,5.76,0.25,1,0
+469,58,technology,Tampa,desktop,Samsung,5.4,0.25,0,0
+470,44,cars,Tampa,mobile,Tesla,6.24,0.28,0,0
+471,23,technology,Tampa,mobile,Apple,8.19,0.33,1,1
+472,34,cars,Tampa,desktop,Tesla,7.49,0.33,0,0
+473,36,coffee,Miami,desktop,Starbucks,3.0,0.28,0,0
+474,53,cars,Miami,mobile,Toyota,6.44,0.33,0,0
+475,24,cars,New York,mobile,Tesla,4.8,0.2,0,0
+476,30,coffee,Tampa,mobile,Starbucks,3.28,0.33,0,0
+477,54,cars,Atlanta,desktop,Tesla,5.76,0.25,0,0
+478,27,coffee,New York,mobile,Starbucks,3.28,0.33,0,0
+479,34,technology,Tampa,mobile,Apple,8.19,0.33,0,0
+480,27,sports,Atlanta,desktop,Adidas,4.91,0.33,0,0
+481,39,coffee,Tampa,desktop,Starbucks,2.73,0.28,0,0
+482,50,technology,Tampa,desktop,Samsung,7.02,0.33,0,0
+483,22,sports,Orlando,mobile,Nike,4.21,0.33,0,0
+484,51,sports,New York,desktop,Adidas,3.78,0.25,0,0
+485,19,technology,Tampa,mobile,Apple,6.3,0.25,1,1
+486,41,sports,Atlanta,mobile,Nike,3.24,0.25,0,0
+487,60,technology,Tampa,mobile,Apple,6.3,0.25,0,0
+488,27,sports,New York,mobile,Nike,4.21,0.33,0,0
+489,56,technology,New York,mobile,Apple,6.3,0.25,0,0
+490,29,technology,Atlanta,desktop,Samsung,7.02,0.33,1,0
+491,23,coffee,Orlando,mobile,Starbucks,3.28,0.33,1,0
+492,63,sports,Orlando,mobile,Nike,3.24,0.25,0,0
+493,46,coffee,Atlanta,mobile,Starbucks,2.52,0.25,0,0
+494,58,technology,Miami,mobile,Apple,6.93,0.25,1,0
+495,52,coffee,Tampa,mobile,Starbucks,2.52,0.25,0,0
+496,24,cars,Tampa,desktop,Tesla,5.76,0.25,0,0
+497,46,cars,Atlanta,mobile,Tesla,6.24,0.28,0,0
+498,47,technology,Tampa,mobile,Apple,6.3,0.25,0,0
+499,23,technology,Tampa,mobile,Apple,8.19,0.33,1,1
+500,48,cars,Miami,mobile,Tesla,6.86,0.28,0,0
+501,25,coffee,Tampa,desktop,Starbucks,2.73,0.28,1,0
+502,30,sports,Miami,desktop,Adidas,5.41,0.33,0,0
+503,36,cars,Orlando,desktop,Tesla,7.49,0.33,0,0
+504,64,sports,Orlando,desktop,Adidas,3.78,0.25,0,0
+505,37,cars,Tampa,desktop,Tesla,7.49,0.33,0,0
+506,35,sports,Orlando,desktop,Adidas,4.91,0.33,0,0
+507,26,technology,Atlanta,desktop,Samsung,7.02,0.33,0,0
+508,52,technology,Orlando,mobile,Apple,6.3,0.25,0,0
+509,52,sports,Atlanta,desktop,Adidas,3.78,0.25,0,0
+510,51,coffee,Tampa,desktop,Starbucks,2.1,0.2,0,0
+511,22,sports,Tampa,mobile,Nike,4.21,0.33,1,0
+512,21,technology,New York,desktop,Samsung,7.02,0.33,0,0
+513,43,coffee,New York,desktop,Starbucks,2.73,0.28,0,0
+514,26,cars,Tampa,desktop,Tesla,7.49,0.33,0,0
+515,48,cars,Atlanta,desktop,Tesla,7.49,0.33,1,0
+516,19,coffee,Miami,mobile,Starbucks,3.6,0.33,1,0
+517,30,coffee,Miami,mobile,Starbucks,3.6,0.33,0,0
+518,42,technology,Atlanta,desktop,Samsung,7.02,0.33,1,0
+519,35,sports,Orlando,mobile,Nike,4.21,0.33,1,0
+520,63,cars,New York,desktop,Tesla,5.76,0.25,0,0
+521,43,technology,Tampa,mobile,Apple,8.19,0.33,1,0
+522,21,cars,Atlanta,mobile,Tesla,4.8,0.2,1,0
+523,47,technology,Orlando,desktop,Samsung,7.02,0.33,0,0
+524,45,sports,Atlanta,mobile,Nike,3.24,0.25,0,0
+525,52,coffee,Miami,mobile,Starbucks,2.77,0.25,0,0
+526,52,cars,Atlanta,mobile,Toyota,5.85,0.33,1,0
+527,28,sports,Atlanta,desktop,Adidas,4.91,0.33,1,1
+528,34,cars,Orlando,mobile,Tesla,6.24,0.28,0,0
+529,49,sports,Miami,mobile,Nike,3.56,0.25,0,0
+530,43,coffee,Orlando,desktop,Starbucks,2.73,0.28,0,0
+531,63,coffee,Tampa,desktop,Starbucks,2.1,0.2,1,0
+532,24,coffee,Orlando,desktop,Starbucks,2.73,0.28,0,0
+533,27,technology,New York,desktop,Samsung,7.02,0.33,0,0
+534,54,technology,Atlanta,desktop,Samsung,5.4,0.25,0,0
+535,27,coffee,New York,desktop,Starbucks,2.73,0.28,1,0
+536,19,sports,Miami,desktop,Adidas,5.41,0.33,1,0
+537,24,technology,Miami,mobile,Apple,9.01,0.33,0,0
+538,65,coffee,Orlando,mobile,Starbucks,2.52,0.25,0,0
+539,37,cars,New York,desktop,Tesla,7.49,0.33,1,0
+540,46,sports,Orlando,mobile,Nike,3.24,0.25,0,0
+541,18,cars,Atlanta,mobile,Tesla,4.8,0.2,0,0
+542,29,technology,Tampa,mobile,Apple,8.19,0.33,0,0
+543,60,cars,Atlanta,mobile,Tesla,4.8,0.2,0,0
+544,50,coffee,Tampa,desktop,Starbucks,2.1,0.2,0,0
+545,29,cars,Miami,desktop,Tesla,8.24,0.33,1,1
+546,50,technology,Miami,mobile,Apple,6.93,0.25,0,0
+547,44,sports,Miami,desktop,Adidas,4.16,0.25,1,0
+548,23,technology,Atlanta,desktop,Samsung,7.02,0.33,0,0
+549,21,cars,Orlando,mobile,Tesla,4.8,0.2,0,0
+550,29,sports,Orlando,mobile,Nike,4.21,0.33,0,0
+551,27,technology,Miami,desktop,Samsung,7.72,0.33,1,0
+552,56,cars,Atlanta,mobile,Tesla,4.8,0.2,1,0
+553,39,sports,Miami,mobile,Adidas,4.5,0.28,0,0
+554,57,sports,Tampa,desktop,Adidas,3.78,0.25,0,0
+555,37,technology,Miami,mobile,Apple,9.01,0.33,0,0
+556,54,cars,New York,mobile,Toyota,5.85,0.33,0,0
+557,21,cars,Atlanta,desktop,Tesla,5.76,0.25,0,0
+558,29,coffee,Orlando,desktop,Starbucks,2.73,0.28,0,0
+559,63,technology,Atlanta,mobile,Apple,6.3,0.25,0,0
+560,32,cars,New York,desktop,Tesla,7.49,0.33,0,0
+561,58,cars,Miami,mobile,Tesla,5.28,0.2,0,0
+562,39,technology,Miami,mobile,Apple,9.01,0.33,0,0
+563,62,sports,Atlanta,desktop,Adidas,3.78,0.25,0,0
+564,64,cars,Orlando,mobile,Tesla,4.8,0.2,1,0
+565,51,sports,Miami,desktop,Adidas,4.16,0.25,0,0
+566,27,coffee,Miami,mobile,Starbucks,3.6,0.33,0,0
+567,31,coffee,Miami,mobile,Starbucks,3.6,0.33,0,0
+568,46,sports,Tampa,mobile,Nike,3.24,0.25,1,0
+569,51,coffee,New York,mobile,Starbucks,2.52,0.25,0,0
+570,43,sports,Miami,mobile,Nike,3.56,0.25,0,0
+571,64,coffee,Tampa,desktop,Starbucks,2.1,0.2,0,0
+572,54,sports,Miami,mobile,Nike,3.56,0.25,0,0
+573,20,coffee,Miami,mobile,Starbucks,3.6,0.33,0,0
+574,27,coffee,Atlanta,desktop,Starbucks,2.73,0.28,0,0
+575,42,technology,Orlando,desktop,Samsung,7.02,0.33,0,0
+576,57,sports,Tampa,mobile,Nike,3.24,0.25,0,0
+577,44,coffee,New York,desktop,Starbucks,2.73,0.28,0,0
+578,44,sports,Atlanta,mobile,Nike,3.24,0.25,0,0
+579,38,cars,New York,mobile,Tesla,6.24,0.28,0,0
+580,31,cars,Tampa,desktop,Tesla,7.49,0.33,0,0
+581,50,coffee,Atlanta,desktop,Starbucks,2.1,0.2,0,0
+582,56,cars,Atlanta,mobile,Tesla,4.8,0.2,0,0
+583,20,technology,New York,mobile,Apple,8.19,0.33,0,0
+584,58,coffee,Atlanta,desktop,Starbucks,2.1,0.2,1,0
+585,27,sports,Tampa,mobile,Nike,4.21,0.33,0,0
+586,52,sports,Atlanta,desktop,Adidas,3.78,0.25,1,1
+587,38,technology,New York,mobile,Apple,8.19,0.33,1,1
+588,26,sports,Orlando,desktop,Adidas,4.91,0.33,0,0
+589,36,sports,New York,mobile,Adidas,4.1,0.28,0,0
+590,21,cars,Tampa,desktop,Tesla,5.76,0.25,0,0
+591,27,sports,Orlando,desktop,Adidas,4.91,0.33,1,0
+592,41,cars,New York,mobile,Tesla,6.24,0.28,0,0
+593,27,coffee,Orlando,desktop,Starbucks,2.73,0.28,0,0
+594,36,coffee,New York,mobile,Starbucks,3.28,0.33,0,0
+595,65,coffee,New York,mobile,Starbucks,2.52,0.25,0,0
+596,47,cars,Miami,mobile,Tesla,6.86,0.28,1,0
+597,65,sports,Atlanta,mobile,Nike,3.24,0.25,0,0
+598,29,technology,Orlando,mobile,Apple,8.19,0.33,1,0
+599,37,sports,Atlanta,mobile,Adidas,4.1,0.28,0,0
+600,63,cars,New York,mobile,Tesla,4.8,0.2,0,0
+601,29,cars,Orlando,mobile,Tesla,6.24,0.28,1,0
+602,18,coffee,Miami,mobile,Starbucks,3.6,0.33,0,0
+603,65,cars,Miami,mobile,Tesla,5.28,0.2,0,0
+604,26,technology,Orlando,mobile,Apple,8.19,0.33,0,0
+605,22,coffee,New York,mobile,Starbucks,3.28,0.33,0,0
+606,19,cars,Orlando,desktop,Tesla,5.76,0.25,0,0
+607,64,cars,New York,mobile,Tesla,4.8,0.2,0,0
+608,33,coffee,New York,desktop,Starbucks,2.73,0.28,0,0
+609,47,sports,Miami,desktop,Adidas,4.16,0.25,0,0
+610,52,cars,New York,desktop,Tesla,5.76,0.25,0,0
+611,31,sports,Atlanta,desktop,Adidas,4.91,0.33,0,0
+612,64,coffee,Orlando,desktop,Starbucks,2.1,0.2,0,0
+613,28,sports,Orlando,mobile,Nike,4.21,0.33,1,0
+614,63,coffee,New York,mobile,Starbucks,2.52,0.25,0,0
+615,21,technology,Orlando,desktop,Samsung,7.02,0.33,0,0
+616,64,sports,Atlanta,mobile,Nike,3.24,0.25,1,0
+617,52,technology,New York,mobile,Apple,6.3,0.25,1,0
+618,26,sports,New York,desktop,Adidas,4.91,0.33,1,0
+619,31,technology,Tampa,mobile,Apple,8.19,0.33,1,0
+620,54,sports,Tampa,mobile,Nike,3.24,0.25,0,0
+621,31,technology,Atlanta,mobile,Apple,8.19,0.33,0,0
+622,50,sports,Atlanta,desktop,Adidas,3.78,0.25,1,0
+623,20,sports,New York,mobile,Nike,4.21,0.33,0,0
+624,33,sports,Miami,mobile,Nike,4.63,0.33,0,0
+625,42,sports,Miami,desktop,Adidas,4.16,0.25,0,0
+626,50,cars,Atlanta,mobile,Tesla,6.24,0.28,1,0
+627,18,cars,New York,mobile,Tesla,4.8,0.2,0,0
+628,18,cars,Atlanta,mobile,Tesla,4.8,0.2,1,1
+629,57,technology,Tampa,mobile,Apple,6.3,0.25,0,0
+630,33,coffee,Tampa,mobile,Starbucks,3.28,0.33,0,0
+631,31,technology,Miami,mobile,Apple,9.01,0.33,0,0
+632,21,coffee,Atlanta,mobile,Starbucks,3.28,0.33,1,0
+633,62,coffee,New York,mobile,Starbucks,2.52,0.25,0,0
+634,55,sports,Atlanta,desktop,Adidas,3.78,0.25,0,0
+635,51,technology,New York,desktop,Samsung,5.4,0.25,1,0
+636,30,coffee,Atlanta,mobile,Starbucks,3.28,0.33,0,0
+637,65,sports,Orlando,desktop,Adidas,3.78,0.25,0,0
+638,65,technology,Atlanta,desktop,Samsung,5.4,0.25,0,0
+639,48,technology,Miami,mobile,Apple,6.93,0.25,1,0
+640,63,cars,New York,desktop,Tesla,5.76,0.25,0,0
+641,22,sports,Tampa,mobile,Nike,4.21,0.33,1,0
+642,26,coffee,Tampa,mobile,Starbucks,3.28,0.33,0,0
+643,62,sports,Miami,mobile,Nike,3.56,0.25,0,0
+644,21,coffee,Tampa,mobile,Starbucks,3.28,0.33,0,0
+645,44,coffee,Tampa,mobile,Starbucks,3.28,0.33,0,0
+646,21,sports,Miami,mobile,Nike,4.63,0.33,0,0
+647,44,coffee,New York,mobile,Starbucks,3.28,0.33,1,0
+648,37,cars,Miami,desktop,Tesla,8.24,0.33,0,0
+649,64,sports,Miami,mobile,Nike,3.56,0.25,0,0
+650,31,coffee,Tampa,desktop,Starbucks,2.73,0.28,0,0
+651,30,cars,Miami,mobile,Tesla,6.86,0.28,1,0
+652,53,sports,Miami,mobile,Nike,3.56,0.25,0,0
+653,35,sports,New York,mobile,Nike,4.21,0.33,1,0
+654,34,cars,Atlanta,desktop,Tesla,7.49,0.33,1,0
+655,31,technology,Tampa,desktop,Samsung,7.02,0.33,0,0
+656,62,coffee,Miami,mobile,Starbucks,2.77,0.25,0,0
+657,47,sports,New York,desktop,Adidas,3.78,0.25,0,0
+658,37,cars,Tampa,desktop,Tesla,7.49,0.33,0,0
+659,63,cars,New York,desktop,Tesla,5.76,0.25,0,0
+660,45,cars,Orlando,mobile,Tesla,6.24,0.28,0,0
+661,55,technology,Orlando,mobile,Apple,6.3,0.25,1,0
+662,29,technology,New York,desktop,Samsung,7.02,0.33,0,0
+663,59,technology,New York,desktop,Samsung,5.4,0.25,0,0
+664,22,sports,Orlando,desktop,Adidas,4.91,0.33,1,0
+665,59,sports,New York,desktop,Adidas,3.78,0.25,1,0
+666,63,sports,Atlanta,mobile,Nike,3.24,0.25,0,0
+667,42,cars,Miami,mobile,Tesla,6.86,0.28,0,0
+668,58,technology,Orlando,mobile,Apple,6.3,0.25,1,0
+669,39,cars,Orlando,desktop,Tesla,7.49,0.33,1,0
+670,53,cars,Atlanta,desktop,Tesla,5.76,0.25,0,0
+671,53,cars,Orlando,desktop,Tesla,5.76,0.25,0,0
+672,25,technology,Orlando,mobile,Apple,8.19,0.33,1,1
+673,20,sports,New York,mobile,Nike,4.21,0.33,0,0
+674,35,cars,Orlando,desktop,Tesla,7.49,0.33,0,0
+675,30,cars,Miami,desktop,Tesla,8.24,0.33,1,0
+676,42,coffee,Miami,desktop,Starbucks,3.0,0.28,0,0
+677,41,technology,Atlanta,desktop,Samsung,7.02,0.33,0,0
+678,49,sports,Tampa,mobile,Nike,3.24,0.25,0,0
+679,40,technology,Orlando,mobile,Apple,8.19,0.33,1,0
+680,40,technology,Atlanta,desktop,Samsung,7.02,0.33,1,0
+681,34,technology,New York,desktop,Samsung,7.02,0.33,0,0
+682,53,coffee,Orlando,desktop,Starbucks,2.1,0.2,1,1
+683,53,sports,Tampa,mobile,Nike,3.24,0.25,0,0
+684,33,coffee,Tampa,desktop,Starbucks,2.73,0.28,0,0
+685,52,technology,New York,desktop,Samsung,5.4,0.25,0,0
+686,32,coffee,New York,desktop,Starbucks,2.73,0.28,0,0
+687,57,cars,Orlando,desktop,Tesla,5.76,0.25,0,0
+688,38,technology,Orlando,desktop,Samsung,7.02,0.33,0,0
+689,57,cars,Atlanta,mobile,Tesla,4.8,0.2,0,0
+690,45,cars,Miami,desktop,Tesla,8.24,0.33,1,1
+691,41,technology,Tampa,desktop,Samsung,7.02,0.33,0,0
+692,56,technology,Orlando,desktop,Samsung,5.4,0.25,0,0
+693,56,sports,Tampa,desktop,Adidas,3.78,0.25,0,0
+694,19,sports,Atlanta,mobile,Nike,4.21,0.33,1,0
+695,22,cars,Orlando,mobile,Tesla,4.8,0.2,0,0
+696,38,cars,Tampa,desktop,Tesla,7.49,0.33,0,0
+697,26,technology,Orlando,desktop,Samsung,7.02,0.33,0,0
+698,59,coffee,Tampa,desktop,Starbucks,2.1,0.2,0,0
+699,52,technology,Miami,mobile,Apple,6.93,0.25,0,0
+700,49,coffee,Miami,mobile,Starbucks,2.77,0.25,1,0
+701,24,cars,Miami,desktop,Tesla,6.34,0.25,0,0
+702,49,technology,Orlando,mobile,Apple,6.3,0.25,0,0
+703,50,coffee,Miami,mobile,Starbucks,2.77,0.25,0,0
+704,34,sports,New York,mobile,Nike,4.21,0.33,1,1
+705,57,coffee,New York,mobile,Starbucks,2.52,0.25,0,0
+706,59,sports,New York,desktop,Adidas,3.78,0.25,1,0
+707,48,coffee,Orlando,desktop,Starbucks,2.1,0.2,1,0
+708,25,cars,Tampa,desktop,Tesla,7.49,0.33,0,0
+709,26,technology,New York,desktop,Samsung,7.02,0.33,0,0
+710,45,technology,New York,mobile,Apple,8.19,0.33,0,0
+711,27,coffee,Orlando,desktop,Starbucks,2.73,0.28,0,0
+712,52,technology,Tampa,desktop,Samsung,5.4,0.25,1,0
+713,57,technology,Miami,mobile,Apple,6.93,0.25,0,0
+714,31,sports,Tampa,mobile,Nike,4.21,0.33,1,0
+715,36,cars,New York,desktop,Tesla,7.49,0.33,0,0
+716,52,coffee,Atlanta,mobile,Starbucks,2.52,0.25,0,0
+717,20,coffee,New York,desktop,Starbucks,2.73,0.28,0,0
+718,59,cars,Orlando,mobile,Tesla,4.8,0.2,0,0
+719,19,cars,Orlando,mobile,Tesla,4.8,0.2,0,0
+720,39,cars,Atlanta,desktop,Tesla,7.49,0.33,0,0
+721,62,cars,Atlanta,mobile,Tesla,4.8,0.2,1,0
+722,54,technology,Tampa,desktop,Samsung,5.4,0.25,0,0
+723,52,cars,Orlando,mobile,Toyota,5.85,0.33,0,0
+724,53,cars,Orlando,mobile,Toyota,5.85,0.33,0,0
+725,19,cars,Atlanta,desktop,Tesla,5.76,0.25,0,0
+726,59,sports,Orlando,mobile,Nike,3.24,0.25,0,0
+727,54,coffee,Tampa,mobile,Starbucks,2.52,0.25,0,0
+728,19,sports,Atlanta,desktop,Adidas,4.91,0.33,1,0
+729,47,cars,Atlanta,desktop,Tesla,7.49,0.33,1,0
+730,39,cars,Orlando,mobile,Tesla,6.24,0.28,0,0
+731,39,technology,Miami,mobile,Apple,9.01,0.33,1,0
+732,36,sports,Miami,desktop,Adidas,5.41,0.33,0,0
+733,51,coffee,New York,desktop,Starbucks,2.1,0.2,0,0
+734,42,coffee,New York,desktop,Starbucks,2.73,0.28,1,0
+735,31,coffee,Atlanta,desktop,Starbucks,2.73,0.28,1,0
+736,63,sports,Atlanta,desktop,Adidas,3.78,0.25,1,0
+737,19,coffee,Orlando,mobile,Starbucks,3.28,0.33,1,1
+738,53,sports,Tampa,desktop,Adidas,3.78,0.25,0,0
+739,32,cars,Tampa,desktop,Tesla,7.49,0.33,0,0
+740,43,cars,Tampa,desktop,Tesla,7.49,0.33,0,0
+741,42,cars,Orlando,desktop,Tesla,7.49,0.33,0,0
+742,25,cars,Atlanta,desktop,Tesla,7.49,0.33,1,0
+743,43,technology,Atlanta,mobile,Apple,8.19,0.33,0,0
+744,22,coffee,Tampa,desktop,Starbucks,2.73,0.28,1,0
+745,27,technology,Atlanta,desktop,Samsung,7.02,0.33,0,0
+746,39,sports,Atlanta,desktop,Adidas,4.91,0.33,0,0
+747,48,cars,Atlanta,mobile,Tesla,6.24,0.28,1,0
+748,54,sports,Tampa,desktop,Adidas,3.78,0.25,0,0
+749,32,technology,Atlanta,mobile,Apple,8.19,0.33,0,0
+750,44,coffee,Atlanta,desktop,Starbucks,2.73,0.28,0,0
+751,64,cars,Tampa,mobile,Tesla,4.8,0.2,0,0
+752,60,cars,Atlanta,desktop,Tesla,5.76,0.25,0,0
+753,39,coffee,Tampa,mobile,Starbucks,3.28,0.33,0,0
+754,19,cars,New York,mobile,Tesla,4.8,0.2,0,0
+755,37,cars,Atlanta,desktop,Tesla,7.49,0.33,0,0
+756,33,sports,Atlanta,mobile,Nike,4.21,0.33,1,0
+757,43,sports,Orlando,mobile,Nike,3.24,0.25,1,0
+758,26,sports,New York,mobile,Nike,4.21,0.33,0,0
+759,26,sports,Orlando,mobile,Nike,4.21,0.33,0,0
+760,64,sports,Miami,desktop,Adidas,4.16,0.25,0,0
+761,25,technology,Orlando,desktop,Samsung,7.02,0.33,1,1
+762,64,sports,Miami,mobile,Nike,3.56,0.25,0,0
+763,44,coffee,Tampa,desktop,Starbucks,2.73,0.28,0,0
+764,24,coffee,Orlando,desktop,Starbucks,2.73,0.28,0,0
+765,43,cars,Tampa,desktop,Tesla,7.49,0.33,1,0
+766,47,sports,New York,desktop,Adidas,3.78,0.25,1,1
+767,34,technology,New York,desktop,Samsung,7.02,0.33,0,0
+768,41,coffee,New York,desktop,Starbucks,2.73,0.28,0,0
+769,39,coffee,Miami,mobile,Starbucks,3.6,0.33,1,0
+770,26,sports,Miami,desktop,Adidas,5.41,0.33,0,0
+771,24,sports,Orlando,mobile,Nike,4.21,0.33,0,0
+772,23,cars,Tampa,mobile,Tesla,4.8,0.2,0,0
+773,39,technology,Orlando,desktop,Samsung,7.02,0.33,0,0
+774,28,sports,Miami,mobile,Nike,4.63,0.33,0,0
+775,62,technology,Atlanta,desktop,Samsung,5.4,0.25,0,0
+776,48,cars,Tampa,desktop,Tesla,7.49,0.33,0,0
+777,49,cars,New York,mobile,Tesla,6.24,0.28,0,0
+778,36,sports,Atlanta,mobile,Adidas,4.1,0.28,0,0
+779,21,technology,Orlando,desktop,Samsung,7.02,0.33,0,0
+780,25,cars,Tampa,mobile,Tesla,6.24,0.28,0,0
+781,28,cars,Orlando,desktop,Tesla,7.49,0.33,0,0
+782,41,coffee,Orlando,mobile,Starbucks,3.28,0.33,0,0
+783,33,technology,New York,mobile,Apple,8.19,0.33,1,0
+784,41,sports,Orlando,desktop,Adidas,3.78,0.25,1,0
+785,39,cars,Miami,desktop,Tesla,8.24,0.33,1,0
+786,64,sports,Miami,mobile,Nike,3.56,0.25,0,0
+787,23,sports,Tampa,desktop,Adidas,4.91,0.33,0,0
+788,30,cars,Atlanta,desktop,Tesla,7.49,0.33,1,1
+789,27,sports,Atlanta,desktop,Adidas,4.91,0.33,1,1
+790,24,technology,New York,desktop,Samsung,7.02,0.33,0,0
+791,63,sports,New York,mobile,Nike,3.24,0.25,0,0
+792,18,technology,Orlando,desktop,Samsung,5.4,0.25,0,0
+793,45,cars,Tampa,mobile,Tesla,6.24,0.28,0,0
+794,59,coffee,Atlanta,mobile,Starbucks,2.52,0.25,0,0
+795,60,coffee,Tampa,desktop,Starbucks,2.1,0.2,1,0
+796,47,coffee,Atlanta,mobile,Starbucks,2.52,0.25,0,0
+797,58,cars,Atlanta,desktop,Tesla,5.76,0.25,0,0
+798,52,cars,Tampa,mobile,Toyota,5.85,0.33,0,0
+799,52,coffee,Orlando,mobile,Starbucks,2.52,0.25,1,0
+800,59,coffee,Atlanta,mobile,Starbucks,2.52,0.25,1,0
+801,32,cars,Tampa,desktop,Tesla,7.49,0.33,0,0
+802,49,technology,Atlanta,mobile,Apple,6.3,0.25,0,0
+803,48,cars,New York,mobile,Tesla,6.24,0.28,1,0
+804,37,technology,New York,desktop,Samsung,7.02,0.33,0,0
+805,46,technology,Miami,desktop,Samsung,7.72,0.33,0,0
+806,54,sports,Atlanta,mobile,Nike,3.24,0.25,0,0
+807,35,coffee,Miami,desktop,Starbucks,3.0,0.28,0,0
+808,49,technology,New York,desktop,Samsung,7.02,0.33,0,0
+809,28,cars,New York,mobile,Tesla,6.24,0.28,0,0
+810,23,sports,New York,desktop,Adidas,4.91,0.33,0,0
+811,19,sports,New York,desktop,Adidas,4.91,0.33,1,1
+812,55,technology,Tampa,mobile,Apple,6.3,0.25,1,1
+813,22,sports,New York,desktop,Adidas,4.91,0.33,0,0
+814,41,technology,Miami,desktop,Samsung,7.72,0.33,0,0
+815,63,cars,Atlanta,desktop,Tesla,5.76,0.25,0,0
+816,60,sports,New York,mobile,Nike,3.24,0.25,0,0
+817,32,technology,Orlando,mobile,Apple,8.19,0.33,1,0
+818,25,coffee,Atlanta,mobile,Starbucks,3.28,0.33,0,0
+819,36,technology,Orlando,desktop,Samsung,7.02,0.33,0,0
+820,28,coffee,Atlanta,desktop,Starbucks,2.73,0.28,0,0
+821,33,coffee,Miami,desktop,Starbucks,3.0,0.28,0,0
+822,48,technology,Tampa,mobile,Apple,6.3,0.25,0,0
+823,60,coffee,Orlando,mobile,Starbucks,2.52,0.25,0,0
+824,44,cars,Tampa,desktop,Tesla,7.49,0.33,1,0
+825,64,cars,Tampa,desktop,Tesla,5.76,0.25,0,0
+826,45,coffee,Tampa,desktop,Starbucks,2.73,0.28,1,0
+827,19,technology,Orlando,mobile,Apple,6.3,0.25,0,0
+828,36,technology,Atlanta,desktop,Samsung,7.02,0.33,1,1
+829,48,coffee,New York,desktop,Starbucks,2.1,0.2,0,0
+830,28,sports,Tampa,desktop,Adidas,4.91,0.33,0,0
+831,59,sports,Miami,desktop,Adidas,4.16,0.25,0,0
+832,46,cars,New York,mobile,Tesla,6.24,0.28,0,0
+833,62,cars,Tampa,desktop,Tesla,5.76,0.25,1,0
+834,25,sports,Miami,desktop,Adidas,5.41,0.33,0,0
+835,25,sports,Orlando,mobile,Nike,4.21,0.33,0,0
+836,21,coffee,Atlanta,desktop,Starbucks,2.73,0.28,1,0
+837,42,cars,Miami,mobile,Tesla,6.86,0.28,0,0
+838,35,technology,Orlando,desktop,Samsung,7.02,0.33,1,0
+839,46,sports,Orlando,desktop,Adidas,3.78,0.25,1,0
+840,45,technology,Miami,desktop,Samsung,7.72,0.33,1,1
+841,52,cars,Miami,mobile,Toyota,6.44,0.33,0,0
+842,44,sports,New York,desktop,Adidas,3.78,0.25,0,0
+843,45,technology,New York,desktop,Samsung,7.02,0.33,0,0
+844,58,cars,New York,mobile,Tesla,4.8,0.2,0,0
+845,30,coffee,Orlando,mobile,Starbucks,3.28,0.33,0,0
+846,36,sports,New York,mobile,Adidas,4.1,0.28,0,0
+847,26,coffee,Atlanta,mobile,Starbucks,3.28,0.33,1,0
+848,25,technology,Orlando,mobile,Apple,8.19,0.33,1,0
+849,23,cars,Miami,mobile,Tesla,5.28,0.2,0,0
+850,59,technology,Tampa,desktop,Samsung,5.4,0.25,0,0
+851,19,coffee,Miami,desktop,Starbucks,3.0,0.28,0,0
+852,23,technology,Miami,desktop,Samsung,7.72,0.33,0,0
+853,55,cars,New York,mobile,Toyota,5.85,0.33,0,0
+854,54,technology,New York,desktop,Samsung,5.4,0.25,0,0
+855,51,technology,Tampa,mobile,Apple,6.3,0.25,0,0
+856,61,coffee,Miami,mobile,Starbucks,2.77,0.25,0,0
+857,64,cars,New York,mobile,Tesla,4.8,0.2,0,0
+858,62,sports,Miami,desktop,Adidas,4.16,0.25,0,0
+859,46,cars,New York,mobile,Tesla,6.24,0.28,1,0
+860,41,technology,Atlanta,mobile,Apple,8.19,0.33,1,0
+861,58,technology,New York,mobile,Apple,6.3,0.25,0,0
+862,28,technology,Orlando,mobile,Apple,8.19,0.33,0,0
+863,36,coffee,New York,desktop,Starbucks,2.73,0.28,0,0
+864,33,technology,Atlanta,desktop,Samsung,7.02,0.33,0,0
+865,33,coffee,Miami,desktop,Starbucks,3.0,0.28,0,0
+866,49,cars,Orlando,desktop,Tesla,7.49,0.33,0,0
+867,20,technology,Tampa,mobile,Apple,8.19,0.33,1,0
+868,36,sports,New York,desktop,Adidas,4.91,0.33,0,0
+869,45,cars,Miami,desktop,Tesla,8.24,0.33,0,0
+870,35,technology,New York,mobile,Apple,8.19,0.33,0,0
+871,59,cars,Tampa,desktop,Tesla,5.76,0.25,1,0
+872,21,cars,New York,mobile,Tesla,4.8,0.2,0,0
+873,31,cars,New York,desktop,Tesla,7.49,0.33,1,0
+874,41,technology,Tampa,mobile,Apple,8.19,0.33,1,0
+875,24,coffee,Miami,mobile,Starbucks,3.6,0.33,1,0
+876,39,sports,Miami,desktop,Adidas,5.41,0.33,1,0
+877,50,technology,Atlanta,mobile,Apple,6.3,0.25,1,0
+878,60,cars,Atlanta,desktop,Tesla,5.76,0.25,0,0
+879,51,technology,Orlando,mobile,Apple,6.3,0.25,0,0
+880,55,sports,Atlanta,desktop,Adidas,3.78,0.25,0,0
+881,28,technology,New York,desktop,Samsung,7.02,0.33,0,0
+882,36,sports,Miami,desktop,Adidas,5.41,0.33,1,0
+883,19,sports,Tampa,mobile,Nike,4.21,0.33,0,0
+884,21,technology,Tampa,desktop,Samsung,7.02,0.33,1,0
+885,41,coffee,Orlando,mobile,Starbucks,3.28,0.33,1,0
+886,25,sports,Tampa,mobile,Nike,4.21,0.33,0,0
+887,40,cars,Atlanta,mobile,Tesla,6.24,0.28,0,0
+888,36,cars,New York,mobile,Tesla,6.24,0.28,1,0
+889,28,cars,Tampa,desktop,Tesla,7.49,0.33,1,1
+890,18,sports,Atlanta,desktop,Adidas,4.91,0.33,0,0
+891,35,technology,Tampa,mobile,Apple,8.19,0.33,1,0
+892,29,cars,Atlanta,desktop,Tesla,7.49,0.33,0,0
+893,20,cars,Tampa,desktop,Tesla,5.76,0.25,0,0
+894,44,technology,New York,desktop,Samsung,7.02,0.33,1,1
+895,48,cars,Tampa,mobile,Tesla,6.24,0.28,0,0
+896,51,sports,New York,mobile,Nike,3.24,0.25,1,0
+897,21,coffee,Tampa,desktop,Starbucks,2.73,0.28,0,0
+898,39,technology,Atlanta,desktop,Samsung,7.02,0.33,0,0
+899,21,sports,Atlanta,mobile,Nike,4.21,0.33,0,0
+900,42,coffee,Tampa,mobile,Starbucks,3.28,0.33,1,0
+901,58,cars,Tampa,desktop,Tesla,5.76,0.25,0,0
+902,54,coffee,New York,mobile,Starbucks,2.52,0.25,0,0
+903,54,cars,Tampa,mobile,Toyota,5.85,0.33,0,0
+904,42,sports,Miami,desktop,Adidas,4.16,0.25,1,0
+905,42,cars,New York,desktop,Tesla,7.49,0.33,0,0
+906,27,cars,Orlando,mobile,Tesla,6.24,0.28,1,0
+907,27,sports,Orlando,desktop,Adidas,4.91,0.33,1,0
+908,51,cars,Miami,mobile,Toyota,6.44,0.33,1,0
+909,27,coffee,New York,desktop,Starbucks,2.73,0.28,1,0
+910,63,cars,Miami,desktop,Tesla,6.34,0.25,0,0
+911,34,technology,Tampa,mobile,Apple,8.19,0.33,0,0
+912,26,coffee,Atlanta,mobile,Starbucks,3.28,0.33,1,1
+913,33,technology,Miami,desktop,Samsung,7.72,0.33,1,1
+914,30,technology,Atlanta,desktop,Samsung,7.02,0.33,1,0
+915,24,technology,Tampa,mobile,Apple,8.19,0.33,0,0
+916,27,coffee,Miami,mobile,Starbucks,3.6,0.33,1,0
+917,20,sports,New York,mobile,Nike,4.21,0.33,0,0
+918,64,sports,Tampa,desktop,Adidas,3.78,0.25,0,0
+919,27,sports,Atlanta,mobile,Nike,4.21,0.33,0,0
+920,60,cars,New York,mobile,Tesla,4.8,0.2,1,1
+921,30,technology,Orlando,desktop,Samsung,7.02,0.33,0,0
+922,37,sports,Orlando,mobile,Adidas,4.1,0.28,1,0
+923,29,sports,Tampa,desktop,Adidas,4.91,0.33,0,0
+924,40,cars,Miami,mobile,Tesla,6.86,0.28,1,0
+925,54,cars,Tampa,desktop,Tesla,5.76,0.25,0,0
+926,49,cars,Orlando,mobile,Tesla,6.24,0.28,0,0
+927,55,cars,New York,desktop,Tesla,5.76,0.25,0,0
+928,61,sports,Orlando,mobile,Nike,3.24,0.25,0,0
+929,53,sports,New York,desktop,Adidas,3.78,0.25,0,0
+930,38,sports,Orlando,mobile,Adidas,4.1,0.28,0,0
+931,51,cars,Orlando,mobile,Toyota,5.85,0.33,1,0
+932,25,cars,Orlando,desktop,Tesla,7.49,0.33,0,0
+933,29,technology,Atlanta,mobile,Apple,8.19,0.33,1,0
+934,31,technology,Atlanta,mobile,Apple,8.19,0.33,1,1
+935,41,sports,Tampa,mobile,Nike,3.24,0.25,0,0
+936,59,sports,New York,desktop,Adidas,3.78,0.25,0,0
+937,54,technology,Atlanta,desktop,Samsung,5.4,0.25,0,0
+938,45,coffee,Orlando,desktop,Starbucks,2.73,0.28,1,0
+939,57,sports,New York,desktop,Adidas,3.78,0.25,1,0
+940,44,cars,Miami,desktop,Tesla,8.24,0.33,1,0
+941,31,technology,Atlanta,mobile,Apple,8.19,0.33,0,0
+942,19,sports,Miami,desktop,Adidas,5.41,0.33,0,0
+943,36,coffee,Miami,mobile,Starbucks,3.6,0.33,0,0
+944,18,technology,Tampa,mobile,Apple,6.3,0.25,0,0
+945,34,cars,Orlando,mobile,Tesla,6.24,0.28,0,0
+946,36,coffee,Orlando,desktop,Starbucks,2.73,0.28,0,0
+947,59,coffee,Miami,mobile,Starbucks,2.77,0.25,0,0
+948,30,sports,Atlanta,mobile,Nike,4.21,0.33,0,0
+949,52,technology,New York,desktop,Samsung,5.4,0.25,0,0
+950,43,technology,Miami,desktop,Samsung,7.72,0.33,0,0
+951,52,coffee,Atlanta,mobile,Starbucks,2.52,0.25,1,0
+952,51,coffee,Miami,desktop,Starbucks,2.31,0.2,0,0
+953,47,technology,Tampa,mobile,Apple,6.3,0.25,0,0
+954,26,technology,Miami,mobile,Apple,9.01,0.33,0,0
+955,50,coffee,Miami,desktop,Starbucks,2.31,0.2,0,0
+956,37,cars,Atlanta,desktop,Tesla,7.49,0.33,0,0
+957,39,cars,Orlando,mobile,Tesla,6.24,0.28,0,0
+958,42,technology,Atlanta,mobile,Apple,8.19,0.33,1,0
+959,22,cars,Miami,mobile,Tesla,5.28,0.2,0,0
+960,55,technology,Orlando,desktop,Samsung,5.4,0.25,0,0
+961,21,sports,Orlando,desktop,Adidas,4.91,0.33,0,0
+962,54,technology,New York,mobile,Apple,6.3,0.25,0,0
+963,47,technology,Tampa,desktop,Samsung,7.02,0.33,0,0
+964,29,sports,Atlanta,desktop,Adidas,4.91,0.33,1,0
+965,30,coffee,Orlando,desktop,Starbucks,2.73,0.28,1,0
+966,25,sports,Miami,mobile,Nike,4.63,0.33,0,0
+967,39,coffee,Atlanta,mobile,Starbucks,3.28,0.33,0,0
+968,20,sports,Atlanta,mobile,Nike,4.21,0.33,1,0
+969,35,coffee,Miami,mobile,Starbucks,3.6,0.33,0,0
+970,51,cars,Miami,desktop,Tesla,6.34,0.25,0,0
+971,59,technology,Tampa,mobile,Apple,6.3,0.25,0,0
+972,53,technology,Miami,desktop,Samsung,5.94,0.25,1,1
+973,44,coffee,Orlando,mobile,Starbucks,3.28,0.33,0,0
+974,35,cars,Atlanta,desktop,Tesla,7.49,0.33,0,0
+975,65,technology,Atlanta,desktop,Samsung,5.4,0.25,0,0
+976,58,cars,Atlanta,desktop,Tesla,5.76,0.25,0,0
+977,35,sports,Tampa,mobile,Nike,4.21,0.33,0,0
+978,47,coffee,Atlanta,mobile,Starbucks,2.52,0.25,0,0
+979,30,sports,Miami,desktop,Adidas,5.41,0.33,0,0
+980,49,cars,Miami,desktop,Tesla,8.24,0.33,0,0
+981,44,sports,Atlanta,desktop,Adidas,3.78,0.25,1,0
+982,49,sports,Atlanta,mobile,Nike,3.24,0.25,0,0
+983,28,coffee,New York,mobile,Starbucks,3.28,0.33,1,0
+984,25,coffee,New York,mobile,Starbucks,3.28,0.33,1,0
+985,36,coffee,Tampa,mobile,Starbucks,3.28,0.33,1,0
+986,52,sports,Orlando,desktop,Adidas,3.78,0.25,0,0
+987,31,coffee,Atlanta,desktop,Starbucks,2.73,0.28,0,0
+988,29,technology,Tampa,desktop,Samsung,7.02,0.33,0,0
+989,61,coffee,Orlando,desktop,Starbucks,2.1,0.2,1,0
+990,23,cars,Miami,mobile,Tesla,5.28,0.2,1,0
+991,46,coffee,Atlanta,mobile,Starbucks,2.52,0.25,1,0
+992,39,sports,Miami,mobile,Adidas,4.5,0.28,1,0
+993,22,coffee,New York,mobile,Starbucks,3.28,0.33,0,0
+994,31,technology,Tampa,desktop,Samsung,7.02,0.33,1,0
+995,59,cars,Tampa,desktop,Tesla,5.76,0.25,0,0
+996,53,coffee,Atlanta,mobile,Starbucks,2.52,0.25,0,0
+997,41,cars,Orlando,mobile,Tesla,6.24,0.28,0,0
+998,48,technology,Miami,mobile,Apple,6.93,0.25,0,0
+999,40,technology,Tampa,desktop,Samsung,7.02,0.33,1,0
+1000,59,sports,New York,mobile,Nike,3.24,0.25,0,0
